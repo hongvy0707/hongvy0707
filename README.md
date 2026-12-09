@@ -31,6 +31,15 @@
 **[Live Voice Translator](https://chenhongwei.pages.dev)**: real-time speech translation in 12 languages for long lectures and meetings, with every sentence and the audio saved on your own device. Whisper re-transcription runs in the browser on WebGPU. Installable PWA on Cloudflare Pages. ([overview](https://github.com/hongvy0707/chenhongwei-translator))
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wish-tree-vn.web.app"><img src="./profile/wish-tree.jpg" alt="Wish Tree: a 3D Christmas tree in a snowy village" /></a>
+</td>
+<td width="50%" valign="top">
+
+**[Wish Tree](https://wish-tree-vn.web.app)**: a shared 3D Christmas tree where friends hang wishes as text, voice, video or Apple Music songs. Launched commercially in Nov 2026 with 3 paid orders. Three.js + Firebase with no backend server: every pricing and permission rule lives in Firestore security rules, covered by emulator tests. Built the whole sales flow myself (VietQR, PayPal, admin dashboard). Source code is private.
+</td>
+</tr>
 </table>
 
 ## 📄 Research
