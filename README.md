@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/hongvy0707/lazaria-online"><img src="./profile/lazaria-online.jpg" alt="Lazaria Online gameplay" /></a>
+<a href="https://lazaria.pages.dev/"><img src="./profile/lazaria-online.jpg" alt="Lazaria Online gameplay" /></a>
 
-**[Lazaria Online](https://github.com/hongvy0707/lazaria-online)**: browser pixel MMORPG with a multiplayer server on Cloudflare Workers + Durable Objects. 11 classes with skill trees, parties of 5, a 3-floor dungeon with per-party instances, loot and EXP split by damage share. Game rules are shared between client and server, so solo and online play use the same formulas.
+**[Lazaria Online](https://lazaria.pages.dev/)** (play online, no download): browser pixel MMORPG with a multiplayer server on Cloudflare Workers + Durable Objects. 11 classes with skill trees, parties of 5, a 3-floor dungeon with per-party instances, loot and EXP split by damage share. Game rules are shared between client and server, so solo and online play use the same formulas.
 </td>
 <td width="50%" valign="top">
 <a href="https://chenhongwei.pages.dev"><img src="./profile/live-voice-translator.jpg" alt="Live Voice Translator on a laptop" /></a>
@@ -63,7 +63,7 @@
 
 - ⚔️ Moving player HP to the server so Lazaria can expand beyond the starting island
 - 🗺️ Building out more regions of the world map
-- 🤝 Looking for contributors: issues and pull requests are welcome in [lazaria-online](https://github.com/hongvy0707/lazaria-online)
+- 🎮 Play the Lazaria demo in your browser: [lazaria.pages.dev](https://lazaria.pages.dev/)
 - 💼 Open to internships and freelance work in web, game or XR development, in Taiwan or remote
 
 ## 📫 Contact
