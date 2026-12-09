@@ -13,7 +13,8 @@
 - 🎮 Solo indie developer making **Lazaria**, an open-world pixel MMORPG that runs in the browser
 - 🤖 I build with AI: **Claude Code** for coding and review, Python generators for maps, NPCs, quests and items, and simulations to balance the in-game economy
 - ☁️ Into **serverless multiplayer**: real-time game servers on Cloudflare Workers + Durable Objects, at zero hosting cost
-- 🌏 Vietnamese, based in Taiwan · I write docs in Vietnamese and English
+- 🎓 Master's student at National Pingtung University, researching VR + large language models for teacher training
+- 🌏 Vietnamese, based in Taiwan · Vietnamese (native), English (TOEIC 730, B2), Mandarin (TOCFL B1)
 
 ## 🗡️ Featured projects
 
@@ -31,6 +32,10 @@
 </td>
 </tr>
 </table>
+
+## 📄 Research
+
+- **[A VR-Based LLM-Augmented Role-Play System for Training Parent-Teacher Communication and Emotional Regulation](https://doi.org/10.1007/978-3-032-32115-2_32)**. Chan Hong Vy, An-Chao Tsai. *Innovative Technologies and Learning* (ICITL 2026), Springer, pp. 331–338.
 
 ## 🛠️ Tech I use
 
@@ -59,7 +64,7 @@
 - ⚔️ Moving player HP to the server so Lazaria can expand beyond the starting island
 - 🗺️ Building out more regions of the world map
 - 🤝 Looking for contributors: issues and pull requests are welcome in [lazaria-online](https://github.com/hongvy0707/lazaria-online)
-- 💼 Open to developer roles in Taiwan or remote
+- 💼 Open to internships and freelance work in web, game or XR development, in Taiwan or remote
 
 ## 📫 Contact
 
