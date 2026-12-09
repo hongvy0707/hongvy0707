@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Chan%20Hong%20Vy&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Web%20Developer%20%C2%B7%20Real-time%20Apps%20%26%20Browser%20Games&descAlignY=58&descSize=18" width="100%" />
+<img src="./profile/header.svg" width="100%" />
 
 <a href="https://github.com/hongvy0707">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=Building+a+browser+MMORPG+from+scratch;Multiplayer+on+the+Cloudflare+free+tier;AI-assisted+game+design+%26+tooling;%F0%9F%87%BB%F0%9F%87%B3+Vietnamese+dev+based+in+Taiwan" alt="typing" />
+  <img src="./profile/typing.svg" alt="typing" />
 </a>
 
 </div>
@@ -75,5 +75,5 @@
 </p>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%" />
+<img src="./profile/footer.svg" width="100%" />
 </div>
