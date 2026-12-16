@@ -34,10 +34,13 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://wish-tree-vn.web.app"><img src="./profile/wish-tree.jpg" alt="Wish Tree: a 3D Christmas tree in a snowy village" /></a>
-</td>
-<td width="50%" valign="top">
 
 **[Wish Tree](https://wish-tree-vn.web.app)**: a shared 3D Christmas tree where friends hang wishes as text, voice, video or Apple Music songs. Launched commercially in Nov 2026 with 3 paid orders. Three.js + Firebase with no backend server: every pricing and permission rule lives in Firestore security rules, covered by emulator tests. Built the whole sales flow myself (VietQR, PayPal, admin dashboard). Source code is private.
+</td>
+<td width="50%" valign="top">
+<a href="https://innate-immunity-ch2.pages.dev"><img src="./profile/innate-immunity.jpg" alt="The First Lines of Defense: a 3D chapter on complement and opsonization" /></a>
+
+**[The First Lines of Defense (第一道防線)](https://innate-immunity-ch2.pages.dev)**: a 3D study game on innate immunity and the complement system, built with Claude. Seven cinematic chapters made procedurally in Three.js with Web Audio sound, three missions as a macrophage, then a timed exam graded by a Cloudflare Pages Function, with anti-cheat rules and a lecturer score table. English and Traditional Chinese. ([overview](https://github.com/hongvy0707/innate-immunity-showcase))
 </td>
 </tr>
 </table>
